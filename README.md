@@ -27,37 +27,37 @@ flowchart LR
 
 ### Architecture (Clean Architecture simplifiée)
 ```mermaid
-graph TD
-  UI[Presentation (Widgets/Pages/Bloc)] --> Domain[Domain (UseCases/Entities/Repo Interface)]
-  Domain --> Data[Data (DataSources/Models/Mappers/Repo Impl)]
-  Data --> Assets[(assets/data/properties_data.json)]
+graph TD;
+  UI["Presentation (Widgets/Pages/Bloc)"] --> Domain["Domain (UseCases/Entities/Repo Interface)"];
+  Domain --> Data["Data (DataSources/Models/Mappers/Repo Impl)"];
+  Data --> Assets["assets/data/properties_data.json"];
 
   subgraph Presentation
-    HS[HomeScreen]
-    MCP[MoroccanCameraPreview]
-    CSS[CardScanScreen]
-    HP[HistoryPage]
+    HS[HomeScreen];
+    MCP[MoroccanCameraPreview];
+    CSS[CardScanScreen];
+    HP[HistoryPage];
   end
 
   subgraph Domain
-    UC[KtpOcrUseCase]
-    ENT[KtpDataEntity]
+    UC[KtpOcrUseCase];
+    ENT[KtpDataEntity];
   end
 
   subgraph Data
-    DS[MoroccanOcrDataSourceImpl]
-    LPS[LocalPropertyService]
-    Mappers[detector / normalize]
-    Models[KtpDataModel / PropertyModel]
+    DS[MoroccanOcrDataSourceImpl];
+    LPS[LocalPropertyService];
+    Mappers[detector / normalize];
+    Models[KtpDataModel / PropertyModel];
   end
 
-  HS --> MCP
-  HS --> CSS
-  HS --> HP
-  MCP --> DS
-  CSS --> LPS
-  DS --> Models
-  LPS --> Assets
+  HS --> MCP;
+  HS --> CSS;
+  HS --> HP;
+  MCP --> DS;
+  CSS --> LPS;
+  DS --> Models;
+  LPS --> Assets;
 ```
 
 ### Parcours utilisateur (Sequence)
