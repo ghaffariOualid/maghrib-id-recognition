@@ -1,0 +1,214 @@
+{
+  "properties": [
+    {
+      "cni": "AB123456",
+      "owner": {
+        "nom": "Alami",
+        "prenom": "Fatima",
+        "dateNaissance": "1985-03-15"
+      },
+      "properties": [
+        {
+          "id": "PROP001",
+          "type": "Appartement",
+          "address": "123 Rue Hassan II, Casablanca",
+          "surface": 85,
+          "rooms": 3,
+          "price": 850000,
+          "status": "Occupé",
+          "coordinates": {
+            "lat": 33.5731,
+            "lng": -7.5898
+          },
+          "polygon": [
+            [33.5731, -7.5898],
+            [33.5732, -7.5898],
+            [33.5732, -7.5897],
+            [33.5731, -7.5897],
+            [33.5731, -7.5898]
+          ]
+        },
+        {
+          "id": "PROP002",
+          "type": "Maison",
+          "address": "45 Avenue Mohammed V, Rabat",
+          "surface": 120,
+          "rooms": 4,
+          "price": 1200000,
+          "status": "Libre",
+          "coordinates": {
+            "lat": 34.0209,
+            "lng": -6.8416
+          },
+          "polygon": [
+            [34.0209, -6.8416],
+            [34.0210, -6.8416],
+            [34.0210, -6.8415],
+            [34.0209, -6.8415],
+            [34.0209, -6.8416]
+          ]
+        }
+      ]
+    },
+    {
+      "cni": "CD789012",
+      "owner": {
+        "nom": "Benjelloun",
+        "prenom": "Ahmed",
+        "dateNaissance": "1978-07-22"
+      },
+      "properties": [
+        {
+          "id": "PROP003",
+          "type": "Villa",
+          "address": "78 Boulevard de la Corniche, Agadir",
+          "surface": 200,
+          "rooms": 5,
+          "price": 2500000,
+          "status": "Occupé",
+          "coordinates": {
+            "lat": 30.4278,
+            "lng": -9.5981
+          },
+          "polygon": [
+            [30.4278, -9.5981],
+            [30.4279, -9.5981],
+            [30.4279, -9.5980],
+            [30.4278, -9.5980],
+            [30.4278, -9.5981]
+          ]
+        }
+      ]
+    },
+    {
+      "cni": "KO1234567",
+      "owner": {
+        "nom": "Temsamani",
+        "prenom": "Mohcine",
+        "dateNaissance": "1990-11-08"
+      },
+      "properties": [
+        {
+          "id": "PROP004",
+          "type": "Studio",
+          "address": "15 Rue des Fleurs, Marrakech",
+          "surface": 35,
+          "rooms": 1,
+          "price": 450000,
+          "status": "Libre",
+          "coordinates": {
+            "lat": 31.6295,
+            "lng": -7.9811
+          },
+          "polygon": [
+            [31.6295, -7.9811],
+            [31.6296, -7.9811],
+            [31.6296, -7.9810],
+            [31.6295, -7.9810],
+            [31.6295, -7.9811]
+          ]
+        },
+        {
+          "id": "PROP005",
+          "type": "Appartement",
+          "address": "92 Avenue Mohammed VI, Fès",
+          "surface": 95,
+          "rooms": 3,
+          "price": 750000,
+          "status": "Occupé",
+          "coordinates": {
+            "lat": 34.0181,
+            "lng": -5.0078
+          },
+          "polygon": [
+            [34.0181, -5.0078],
+            [34.0182, -5.0078],
+            [34.0182, -5.0077],
+            [34.0181, -5.0077],
+            [34.0181, -5.0078]
+          ]
+        }
+      ]
+    },
+    {
+      "cni": "GH901234",
+      "owner": {
+        "nom": "El Fassi",
+        "prenom": "Karim",
+        "dateNaissance": "1982-04-12"
+      },
+      "properties": [
+        {
+          "id": "PROP006",
+          "type": "Maison",
+          "address": "67 Rue de la Plage, Tanger",
+          "surface": 150,
+          "rooms": 4,
+          "price": 1800000,
+          "status": "Libre",
+          "coordinates": {
+            "lat": 35.7595,
+            "lng": -5.8340
+          },
+          "polygon": [
+            [35.7595, -5.8340],
+            [35.7596, -5.8340],
+            [35.7596, -5.8339],
+            [35.7595, -5.8339],
+            [35.7595, -5.8340]
+          ]
+        }
+      ]
+    },
+    {
+      "cni": "IJ567890",
+      "owner": {
+        "nom": "Bennani",
+        "prenom": "Sara",
+        "dateNaissance": "1988-09-30"
+      },
+      "properties": [
+        {
+          "id": "PROP007",
+          "type": "Appartement",
+          "address": "34 Boulevard Hassan II, Meknès",
+          "surface": 75,
+          "rooms": 2,
+          "price": 600000,
+          "status": "Occupé",
+          "coordinates": {
+            "lat": 33.8935,
+            "lng": -5.5473
+          },
+          "polygon": [
+            [33.8935, -5.5473],
+            [33.8936, -5.5473],
+            [33.8936, -5.5472],
+            [33.8935, -5.5472],
+            [33.8935, -5.5473]
+          ]
+        },
+        {
+          "id": "PROP008",
+          "type": "Villa",
+          "address": "89 Route d'Essaouira, Safi",
+          "surface": 180,
+          "rooms": 5,
+          "price": 2200000,
+          "status": "Libre",
+          "coordinates": {
+            "lat": 32.2988,
+            "lng": -9.2377
+          },
+          "polygon": [
+            [32.2988, -9.2377],
+            [32.2989, -9.2377],
+            [32.2989, -9.2376],
+            [32.2988, -9.2376],
+            [32.2988, -9.2377]
+          ]
+        }
+      ]
+    }
+  ]
+}
